@@ -1,1176 +1,1175 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>MEMADOPT | Register</title>
+    <title>MEMADOPT | Register</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
-}
+        body {
+            background: #edf3f5;
+        }
 
-body{
-    background:#edf3f5;
-}
+        .container {
+            width: 96%;
+            height: 96vh;
+            margin: 15px auto;
+            background: #e8f0f3;
+            border-radius: 20px;
+            overflow: hidden;
+        }
 
-.container{
-    width:96%;
-    height:96vh;
-    margin:15px auto;
-    background:#e8f0f3;
-    border-radius:20px;
-    overflow:hidden;
-}
+        /*================ NAVBAR ================*/
 
-/*================ NAVBAR ================*/
+        header {
 
-header{
+            height: 80px;
 
-    height:80px;
+            display: flex;
 
-    display:flex;
+            justify-content: space-between;
 
-    justify-content:space-between;
+            align-items: center;
 
-    align-items:center;
+            padding: 0 40px;
 
-    padding:0 40px;
+        }
 
-}
+        .logo {
 
-.logo{
+            display: flex;
 
-    display:flex;
+            align-items: center;
 
-    align-items:center;
+            gap: 10px;
 
-    gap:10px;
+        }
 
-}
+        .logo img {
 
-.logo img{
+            width: 55px;
 
-    width:55px;
+        }
 
-}
+        .logo h2 {
 
-.logo h2{
+            color: #DD8244;
 
-    color:#DD8244;
+            font-size: 30px;
 
-    font-size:30px;
+        }
 
-}
+        nav {
 
-nav{
+            display: flex;
 
-    display:flex;
+            gap: 45px;
 
-    gap:45px;
+        }
 
-}
+        nav a {
 
-nav a{
+            text-decoration: none;
 
-    text-decoration:none;
+            color: #222;
 
-    color:#222;
+            letter-spacing: 3px;
 
-    letter-spacing:3px;
+            font-size: 13px;
 
-    font-size:13px;
+            transition: .3s;
 
-    transition:.3s;
+        }
 
-}
+        nav a:hover {
 
-nav a:hover{
+            color: #DD8244;
 
-    color:#DD8244;
+        }
 
-}
+        .active {
 
-.active{
+            font-weight: bold;
 
-    font-weight:bold;
+        }
 
-}
+        /*================ CONTENT ================*/
 
-/*================ CONTENT ================*/
+        .main {
 
-.main{
+            height: calc(100% - 80px);
 
-    height:calc(100% - 80px);
+            display: flex;
 
-    display:flex;
+            gap: 25px;
 
-    gap:25px;
+            padding: 0 25px 25px;
 
-    padding:0 25px 25px;
+        }
 
-}
+        /*================ LEFT IMAGE ================*/
 
-/*================ LEFT IMAGE ================*/
+        .left {
 
-.left{
+            width: 50%;
 
-    width:50%;
+        }
 
-}
+        .left img {
 
-.left img{
+            width: 100%;
 
-    width:100%;
+            height: 100%;
 
-    height:100%;
+            object-fit: cover;
 
-    object-fit:cover;
+            border-radius: 30px;
 
-    border-radius:30px;
+        }
 
-}
+        /*================ RIGHT FORM ================*/
 
-/*================ RIGHT FORM ================*/
+        .right {
 
-.right{
+            width: 50%;
 
-    width:50%;
+            background: #f8fbfc;
 
-    background:#f8fbfc;
+            border-radius: 30px;
 
-    border-radius:30px;
+            padding: 35px;
 
-    padding:35px;
+            overflow-y: auto;
 
-    overflow-y:auto;
+        }
 
-}
+        .right::-webkit-scrollbar {
 
-.right::-webkit-scrollbar{
+            width: 7px;
 
-    width:7px;
+        }
 
-}
+        .right::-webkit-scrollbar-thumb {
 
-.right::-webkit-scrollbar-thumb{
+            background: #c8c8c8;
 
-    background:#c8c8c8;
+            border-radius: 20px;
 
-    border-radius:20px;
+        }
 
-}
+        .title {
 
-.title{
+            color: #DD8244;
 
-    color:#DD8244;
+            font-size: 52px;
 
-    font-size:52px;
+            font-weight: 700;
 
-    font-weight:700;
+        }
 
-}
+        .subtitle {
 
-.subtitle{
+            color: #444;
 
-    color:#444;
+            margin-bottom: 30px;
 
-    margin-bottom:30px;
+        }
 
-}
+        .section {
 
-.section{
+            margin-bottom: 35px;
 
-    margin-bottom:35px;
+        }
 
-}
+        .section h3 {
 
-.section h3{
+            color: #DD8244;
 
-    color:#DD8244;
+            margin-bottom: 15px;
 
-    margin-bottom:15px;
+        }
 
-}
+        .row {
 
-.row{
+            display: flex;
 
-    display:flex;
+            gap: 15px;
 
-    gap:15px;
+            margin-bottom: 15px;
 
-    margin-bottom:15px;
+        }
 
-}
+        .input {
 
-.input{
+            flex: 1;
 
-    flex:1;
+        }
 
-}
+        .input label {
 
-.input label{
+            display: block;
 
-    display:block;
+            font-size: 13px;
 
-    font-size:13px;
+            margin-bottom: 5px;
 
-    margin-bottom:5px;
+        }
 
-}
+        .input input,
 
-.input input,
+        .input select {
 
-.input select{
+            width: 100%;
 
-    width:100%;
+            height: 48px;
 
-    height:48px;
+            border: none;
 
-    border:none;
+            outline: none;
 
-    outline:none;
+            border-radius: 30px;
 
-    border-radius:30px;
+            padding: 15px;
 
-    padding:15px;
+            background: white;
 
-    background:white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
 
-    box-shadow:0 2px 6px rgba(0,0,0,.08);
+        }
 
-}
+        textarea {
 
-textarea{
+            width: 100%;
 
-    width:100%;
+            height: 120px;
 
-    height:120px;
+            border: none;
 
-    border:none;
+            outline: none;
 
-    outline:none;
+            resize: none;
 
-    resize:none;
+            border-radius: 25px;
 
-    border-radius:25px;
+            padding: 15px;
 
-    padding:15px;
+            background: white;
 
-    background:white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
 
-    box-shadow:0 2px 6px rgba(0,0,0,.08);
+        }
 
-}
+        /*================ UPLOAD BOX ================*/
 
-/*================ UPLOAD BOX ================*/
+        .upload-box {
 
-.upload-box{
+            margin-top: 15px;
 
-    margin-top:15px;
+            border: 2px dashed #DD8244;
 
-    border:2px dashed #DD8244;
+            border-radius: 25px;
 
-    border-radius:25px;
+            padding: 30px;
 
-    padding:30px;
+            text-align: center;
 
-    text-align:center;
+            background: white;
 
-    background:white;
+        }
 
-}
+        .upload-box h4 {
 
-.upload-box h4{
+            color: #DD8244;
 
-    color:#DD8244;
+            margin-bottom: 10px;
 
-    margin-bottom:10px;
+        }
 
-}
+        .upload-box p {
 
-.upload-box p{
+            font-size: 14px;
 
-    font-size:14px;
+            color: #666;
 
-    color:#666;
+            line-height: 25px;
 
-    line-height:25px;
+        }
 
-}
+        .next-btn {
 
-.next-btn{
+            width: 260px;
 
-    width:260px;
+            height: 60px;
 
-    height:60px;
+            display: block;
 
-    display:block;
+            margin: 35px auto;
 
-    margin:35px auto;
+            border: none;
 
-    border:none;
+            border-radius: 40px;
 
-    border-radius:40px;
+            background: #DD8244;
 
-    background:#DD8244;
+            color: white;
 
-    color:white;
+            font-size: 22px;
 
-    font-size:22px;
+            font-weight: 600;
 
-    font-weight:600;
+            cursor: pointer;
 
-    cursor:pointer;
+            transition: .3s;
 
-    transition:.3s;
+        }
 
-}
+        .next-btn:hover {
 
-.next-btn:hover{
+            background: #c86d31;
 
-    background:#c86d31;
+            transform: scale(1.03);
 
-    transform:scale(1.03);
+        }
 
-}
+        @media(max-width:1000px) {
 
-@media(max-width:1000px){
+            .main {
 
-.main{
+                flex-direction: column;
 
-flex-direction:column;
+                height: auto;
 
-height:auto;
+            }
 
-}
+            .left,
 
-.left,
+            .right {
 
-.right{
+                width: 100%;
 
-width:100%;
+            }
 
-}
+            .left img {
 
-.left img{
+                height: 450px;
 
-height:450px;
+            }
 
-}
-
-}
-
-</style>
+        }
+    </style>
 
 </head>
 
 <body>
 
-<div class="container">
+    <div class="container">
 
-<header>
+        <header>
 
-<div class="logo">
+            <div class="logo">
 
-<img src="images/logo.png">
+                <img src="images/logo.png">
 
-<h2>MEMADOPT</h2>
+                <h2>MEMADOPT</h2>
 
-</div>
+            </div>
 
-<nav>
+            <nav>
 
-<a href="#">HOME</a>
+                <a href="#">HOME</a>
 
-<a href="#">PETS</a>
+                <a href="#">PETS</a>
 
-<a href="#" class="active">REGISTER</a>
+                <a href="#" class="active">REGISTER</a>
 
-<a href="#">CONTACT US</a>
+                <a href="#">CONTACT US</a>
 
-</nav>
+            </nav>
 
-</header>
+        </header>
 
-<div class="main">
+        <div class="main">
 
-<div class="left">
+            <div class="left">
 
-<img src="register.png">
+                <img src="register.png">
 
-</div>
+            </div>
 
-<div class="right">
+            <div class="right">
 
-<div class="title">Register</div>
+                <div class="title">Register</div>
 
-<div class="subtitle">
+                <div class="subtitle">
 
-Answer the form to be a member.
+                    Answer the form to be a member.
 
-</div>
+                </div>
 
-<!-- ================= Applicant Information ================= -->
+                <!-- ================= Applicant Information ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Applicant Information</h3>
+                    <h3>Applicant Information</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>First Name</label>
-<input type="text" placeholder="Enter First Name">
-</div>
+                        <div class="input">
+                            <label>First Name</label>
+                            <input type="text" placeholder="Enter First Name">
+                        </div>
 
-<div class="input">
-<label>Middle Name</label>
-<input type="text" placeholder="Enter Middle Name">
-</div>
+                        <div class="input">
+                            <label>Middle Name</label>
+                            <input type="text" placeholder="Enter Middle Name">
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>Last Name</label>
-<input type="text" placeholder="Enter Last Name">
-</div>
+                        <div class="input">
+                            <label>Last Name</label>
+                            <input type="text" placeholder="Enter Last Name">
+                        </div>
 
-<div class="input">
-<label>Birth Date</label>
-<input type="date">
-</div>
+                        <div class="input">
+                            <label>Birth Date</label>
+                            <input type="date">
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>Contact Number</label>
-<input type="text" placeholder="09XXXXXXXXX">
-</div>
+                        <div class="input">
+                            <label>Contact Number</label>
+                            <input type="text" placeholder="09XXXXXXXXX">
+                        </div>
 
-<div class="input">
-<label>Email Address</label>
-<input type="email" placeholder="example@email.com">
-</div>
+                        <div class="input">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="example@email.com">
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Government ID ================= -->
+                <!-- ================= Government ID ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Identity Verification</h3>
+                    <h3>Identity Verification</h3>
 
-<div class="upload-box">
+                    <div class="upload-box">
 
-<h4>📷 Upload Government ID</h4>
+                        <h4>📷 Upload Government ID</h4>
 
-<p>
+                        <p>
 
-Accepted IDs
+                            Accepted IDs
 
-<br><br>
+                            <br><br>
 
-• National ID
+                            • National ID
 
-<br>
+                            <br>
 
-• Driver's License
+                            • Driver's License
 
-<br>
+                            <br>
 
-• Birth Certificate
+                            • Birth Certificate
 
-<br>
+                            <br>
 
-• Passport
+                            • Passport
 
-<br>
+                            <br>
 
-• Other Government ID
+                            • Other Government ID
 
-</p>
+                        </p>
 
-<br>
+                        <br>
 
-<input type="file">
+                        <input type="file">
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Household & Living Situation ================= -->
+                <!-- ================= Household & Living Situation ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Household & Living Situation</h3>
+                    <h3>Household & Living Situation</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>Housing Type</label>
+                        <div class="input">
+                            <label>Housing Type</label>
 
-<select>
-<option>Select Housing Type</option>
-<option>House</option>
-<option>Apartment</option>
-<option>Condominium</option>
-<option>Dormitory</option>
-<option>Other</option>
-</select>
+                            <select>
+                                <option>Select Housing Type</option>
+                                <option>House</option>
+                                <option>Apartment</option>
+                                <option>Condominium</option>
+                                <option>Dormitory</option>
+                                <option>Other</option>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
-<label>Ownership</label>
+                        <div class="input">
+                            <label>Ownership</label>
 
-<select>
-<option>Select</option>
-<option>Owned</option>
-<option>Rented</option>
-</select>
+                            <select>
+                                <option>Select</option>
+                                <option>Owned</option>
+                                <option>Rented</option>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>If Renting, Are Pets Allowed?</label>
+                        <div class="input">
+                            <label>If Renting, Are Pets Allowed?</label>
 
-<select>
-<option>Select</option>
-<option>Yes</option>
-<option>No</option>
-</select>
+                            <select>
+                                <option>Select</option>
+                                <option>Yes</option>
+                                <option>No</option>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
-<label>Household Composition</label>
+                        <div class="input">
+                            <label>Household Composition</label>
 
-<select>
-<option>Select</option>
-<option>Lives Alone</option>
-<option>Lives with Family</option>
-<option>Lives with Roommates</option>
-</select>
+                            <select>
+                                <option>Select</option>
+                                <option>Lives Alone</option>
+                                <option>Lives with Family</option>
+                                <option>Lives with Roommates</option>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
-<label>Does anyone have pet allergies?</label>
+                        <div class="input">
+                            <label>Does anyone have pet allergies?</label>
 
-<select>
-<option>Select</option>
-<option>Yes</option>
-<option>No</option>
-</select>
+                            <select>
+                                <option>Select</option>
+                                <option>Yes</option>
+                                <option>No</option>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
-<label>Number of Household Members</label>
-<input type="number" placeholder="0">
-</div>
+                        <div class="input">
+                            <label>Number of Household Members</label>
+                            <input type="number" placeholder="0">
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Pet Lifestyle & Experience ================= -->
+                <!-- ================= Pet Lifestyle & Experience ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Pet Lifestyle & Experience</h3>
+                    <h3>Pet Lifestyle & Experience</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Have you owned pets before?</label>
+                            <label>Have you owned pets before?</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Yes</option>
+                                <option>Yes</option>
 
-<option>No</option>
+                                <option>No</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Current Pets</label>
+                            <label>Current Pets</label>
 
-<input type="text" placeholder="Dog, Cat, etc.">
+                            <input type="text" placeholder="Dog, Cat, etc.">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>How many hours will the pet be left alone?</label>
+                            <label>How many hours will the pet be left alone?</label>
 
-<input type="text" placeholder="Example: 4 Hours">
+                            <input type="text" placeholder="Example: 4 Hours">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Where will the pet stay?</label>
+                            <label>Where will the pet stay?</label>
 
-<input type="text" placeholder="Indoor / Outdoor">
+                            <input type="text" placeholder="Indoor / Outdoor">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Who will primarily take care of the pet?</label>
+                            <label>Who will primarily take care of the pet?</label>
 
-<input type="text" placeholder="Owner / Family Member">
+                            <input type="text" placeholder="Owner / Family Member">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Veterinary Information ================= -->
+                <!-- ================= Veterinary Information ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Veterinary Information</h3>
+                    <h3>Veterinary Information</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Veterinary Clinic</label>
+                            <label>Preferred Veterinary Clinic</label>
 
-<input type="text" placeholder="Clinic Name">
+                            <input type="text" placeholder="Clinic Name">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Veterinarian</label>
+                            <label>Veterinarian</label>
 
-<input type="text" placeholder="Doctor's Name">
+                            <input type="text" placeholder="Doctor's Name">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Adoption Preferences ================= -->
+                <!-- ================= Adoption Preferences ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Adoption Preferences</h3>
+                    <h3>Adoption Preferences</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Animal</label>
+                            <label>Preferred Animal</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Dog</option>
+                                <option>Dog</option>
 
-<option>Cat</option>
+                                <option>Cat</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Breed</label>
+                            <label>Preferred Breed</label>
 
-<input type="text" placeholder="Golden Retriever">
+                            <input type="text" placeholder="Golden Retriever">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Age</label>
+                            <label>Preferred Age</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Baby</option>
+                                <option>Baby</option>
 
-<option>Young</option>
+                                <option>Young</option>
 
-<option>Adult</option>
+                                <option>Adult</option>
 
-<option>Senior</option>
+                                <option>Senior</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Gender</label>
+                            <label>Preferred Gender</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Male</option>
+                                <option>Male</option>
 
-<option>Female</option>
+                                <option>Female</option>
 
-<option>No Preference</option>
+                                <option>No Preference</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Size</label>
+                            <label>Preferred Size</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Small</option>
+                                <option>Small</option>
 
-<option>Medium</option>
+                                <option>Medium</option>
 
-<option>Large</option>
+                                <option>Large</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Energy Level</label>
+                            <label>Energy Level</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Low</option>
+                                <option>Low</option>
 
-<option>Moderate</option>
+                                <option>Moderate</option>
 
-<option>High</option>
+                                <option>High</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Emergency Contact ================= -->
+                <!-- ================= Emergency Contact ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Emergency Contact</h3>
+                    <h3>Emergency Contact</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Contact Person</label>
+                            <label>Contact Person</label>
 
-<input type="text" placeholder="Full Name">
+                            <input type="text" placeholder="Full Name">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Relationship</label>
+                            <label>Relationship</label>
 
-<input type="text" placeholder="Mother, Brother, etc.">
+                            <input type="text" placeholder="Mother, Brother, etc.">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Contact Number</label>
+                            <label>Contact Number</label>
 
-<input type="text" placeholder="09XXXXXXXXX">
+                            <input type="text" placeholder="09XXXXXXXXX">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
-<!-- ================= Pet Lifestyle & Experience ================= -->
+                </div>
+                <!-- ================= Pet Lifestyle & Experience ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Pet Lifestyle & Experience</h3>
+                    <h3>Pet Lifestyle & Experience</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Have you owned pets before?</label>
+                            <label>Have you owned pets before?</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Yes</option>
+                                <option>Yes</option>
 
-<option>No</option>
+                                <option>No</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Current Pets</label>
+                            <label>Current Pets</label>
 
-<input type="text" placeholder="Dog, Cat, etc.">
+                            <input type="text" placeholder="Dog, Cat, etc.">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>How many hours will the pet be left alone?</label>
+                            <label>How many hours will the pet be left alone?</label>
 
-<input type="text" placeholder="Example: 4 Hours">
+                            <input type="text" placeholder="Example: 4 Hours">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Where will the pet stay?</label>
+                            <label>Where will the pet stay?</label>
 
-<input type="text" placeholder="Indoor / Outdoor">
+                            <input type="text" placeholder="Indoor / Outdoor">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Who will primarily take care of the pet?</label>
+                            <label>Who will primarily take care of the pet?</label>
 
-<input type="text" placeholder="Owner / Family Member">
+                            <input type="text" placeholder="Owner / Family Member">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Veterinary Information ================= -->
+                <!-- ================= Veterinary Information ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Veterinary Information</h3>
+                    <h3>Veterinary Information</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Veterinary Clinic</label>
+                            <label>Preferred Veterinary Clinic</label>
 
-<input type="text" placeholder="Clinic Name">
+                            <input type="text" placeholder="Clinic Name">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Veterinarian</label>
+                            <label>Veterinarian</label>
 
-<input type="text" placeholder="Doctor's Name">
+                            <input type="text" placeholder="Doctor's Name">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Adoption Preferences ================= -->
+                <!-- ================= Adoption Preferences ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Adoption Preferences</h3>
+                    <h3>Adoption Preferences</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Animal</label>
+                            <label>Preferred Animal</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Dog</option>
+                                <option>Dog</option>
 
-<option>Cat</option>
+                                <option>Cat</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Breed</label>
+                            <label>Preferred Breed</label>
 
-<input type="text" placeholder="Golden Retriever">
+                            <input type="text" placeholder="Golden Retriever">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Age</label>
+                            <label>Preferred Age</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Baby</option>
+                                <option>Baby</option>
 
-<option>Young</option>
+                                <option>Young</option>
 
-<option>Adult</option>
+                                <option>Adult</option>
 
-<option>Senior</option>
+                                <option>Senior</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Gender</label>
+                            <label>Preferred Gender</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Male</option>
+                                <option>Male</option>
 
-<option>Female</option>
+                                <option>Female</option>
 
-<option>No Preference</option>
+                                <option>No Preference</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Preferred Size</label>
+                            <label>Preferred Size</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Small</option>
+                                <option>Small</option>
 
-<option>Medium</option>
+                                <option>Medium</option>
 
-<option>Large</option>
+                                <option>Large</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Energy Level</label>
+                            <label>Energy Level</label>
 
-<select>
+                            <select>
 
-<option>Select</option>
+                                <option>Select</option>
 
-<option>Low</option>
+                                <option>Low</option>
 
-<option>Moderate</option>
+                                <option>Moderate</option>
 
-<option>High</option>
+                                <option>High</option>
 
-</select>
+                            </select>
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Emergency Contact ================= -->
+                <!-- ================= Emergency Contact ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Emergency Contact</h3>
+                    <h3>Emergency Contact</h3>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Contact Person</label>
+                            <label>Contact Person</label>
 
-<input type="text" placeholder="Full Name">
+                            <input type="text" placeholder="Full Name">
 
-</div>
+                        </div>
 
-<div class="input">
+                        <div class="input">
 
-<label>Relationship</label>
+                            <label>Relationship</label>
 
-<input type="text" placeholder="Mother, Brother, etc.">
+                            <input type="text" placeholder="Mother, Brother, etc.">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-<div class="row">
+                    <div class="row">
 
-<div class="input">
+                        <div class="input">
 
-<label>Contact Number</label>
+                            <label>Contact Number</label>
 
-<input type="text" placeholder="09XXXXXXXXX">
+                            <input type="text" placeholder="09XXXXXXXXX">
 
-</div>
+                        </div>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Additional Questions ================= -->
+                <!-- ================= Additional Questions ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Additional Questions</h3>
+                    <h3>Additional Questions</h3>
 
-<div class="input">
+                    <div class="input">
 
-<label>Why do you want to adopt a pet?</label>
+                        <label>Why do you want to adopt a pet?</label>
 
-<textarea placeholder="Tell us why you'd like to adopt a pet..."></textarea>
+                        <textarea placeholder="Tell us why you'd like to adopt a pet..."></textarea>
 
-</div>
+                    </div>
 
-<br>
+                    <br>
 
-<div class="input">
+                    <div class="input">
 
-<label>How will you care for your pet?</label>
+                        <label>How will you care for your pet?</label>
 
-<textarea placeholder="Describe your daily care routine..."></textarea>
+                        <textarea placeholder="Describe your daily care routine..."></textarea>
 
-</div>
+                    </div>
 
-<br>
+                    <br>
 
-<div class="input">
+                    <div class="input">
 
-<label>Anything else you'd like us to know?</label>
+                        <label>Anything else you'd like us to know?</label>
 
-<textarea placeholder="Additional information..."></textarea>
+                        <textarea placeholder="Additional information..."></textarea>
 
-</div>
+                    </div>
 
-</div>
+                </div>
 
-<!-- ================= Agreement ================= -->
+                <!-- ================= Agreement ================= -->
 
-<div class="section">
+                <div class="section">
 
-<h3>Declaration</h3>
+                    <h3>Declaration</h3>
 
-<label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:24px;">
+                    <label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:24px;">
 
-<input type="checkbox" style="margin-top:5px;">
+                        <input type="checkbox" style="margin-top:5px;">
 
-<span>
+                        <span>
 
-I certify that the information provided above is true and complete. I understand that submitting this application does not automatically guarantee approval for pet adoption.
+                            I certify that the information provided above is true and complete. I understand that submitting this application does not automatically guarantee approval for pet adoption.
 
-</span>
+                        </span>
 
-</label>
+                    </label>
 
-</div>
+                </div>
 
-<button class="next-btn">
+                <button class="next-btn">
 
-SUBMIT FORM 
+                    SUBMIT FORM
 
-</button>
+                </button>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</div>
+    </div>
 
 </body>
 
