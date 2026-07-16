@@ -368,10 +368,10 @@
 
             <!-- ----- Logo ----- -->
             <div class="logo">
-                <img src="images/logo.png">
+                <img src="Memadopt logo_Official.png">
                 <ul>
                     <li>
-                        <a href="#">
+                        <a href="Homepage.php">
                             <h2>MEMADOPT</h2>
                         </a>
                     </li>

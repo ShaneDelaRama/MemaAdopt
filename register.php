@@ -48,27 +48,29 @@
         }
 
         .logo {
-
             display: flex;
-
             align-items: center;
-
             gap: 10px;
-
         }
 
         .logo img {
-
-            width: 55px;
-
+            width: 40px;
         }
 
-        .logo h2 {
+        .logo ul {
+            display: flex;
+            list-style: none;
+            gap: 45px;
+        }
 
-            color: #DD8244;
+        .logo a {
+            text-decoration: none;
+            color: #D8783C;
+            font-weight: 700;
+        }
 
-            font-size: 30px;
-
+        .logo a:hover {
+            color: #a14f1c;
         }
 
         nav {
@@ -379,11 +381,14 @@
         <header>
 
             <div class="logo">
-
-                <img src="images/logo.png">
-
-                <h2>MEMADOPT</h2>
-
+                <img src="Memadopt logo_Official.png">
+                <ul>
+                    <li>
+                        <a href="Homepage.php">
+                            <h2>MEMADOPT</h2>
+                        </a>
+                    </li>
+                </ul>
             </div>
 
             <nav>

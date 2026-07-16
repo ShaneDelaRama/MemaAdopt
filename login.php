@@ -89,13 +89,12 @@
         .logo {
             display: flex;
             align-items: center;
+            gap: 10px;
         }
 
         .logo img {
             width: 40px;
-            margin-right: 10px;
         }
-
 
         .logo ul {
             display: flex;
@@ -450,16 +449,16 @@
 
                 <!-- LOGO -->
 
-                <div class="logo">
-
-                    <img src="logo.png">
-                    <ul>
-                        <li>
-                            <h2><a href="">MEMADOPT</h2></a>
-                        </li>
-                    </ul>
-
-                </div>
+               <div class="logo">
+                <img src="Memadopt logo_Official.png">
+                <ul>
+                    <li>
+                        <a href="Homepage.php">
+                            <h2>MEMADOPT</h2>
+                        </a>
+                    </li>
+                </ul>
+            </div>
 
                 <!-- NAVIGATION -->
 
