@@ -61,7 +61,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <div class="login-card">
         <h1>Login</h1>
         <?= $message ?>
-        <form action="login.php" method="POST">
+        <form action="Login.php" method="POST">
             <div class="form-group">
                 <label>Username</label>
                 <input type="text" name="username" required>
@@ -77,7 +77,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <button type="submit" class="btn">LOG IN</button>
         </form>
         <div class="links">
-            Don't have an account? <a href="register.php">Register</a>
+            Don't have an account? <a href="Register.php">Register</a>
         </div>
     </div>
 </body>
