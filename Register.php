@@ -74,7 +74,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <h1>Register</h1>
             <p style="color: #666; font-size: 14px;">Answer form to be a member</p>
             <?= $message ?>
-            <form action="register.php" method="POST">
+            <form action="Register.php" method="POST">
                 <div class="form-group">
                     <label>Username</label>
                     <input type="text" name="username" required>
